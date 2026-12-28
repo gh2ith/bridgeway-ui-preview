@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en" data-page="supervisor-dashboard" data-password-minimum="12" data-account-invitations="false">
+<head><script src='/bridgeway-ui-preview/preview.js'></script>
+    <meta charset="utf-8" /><meta name="robots" content="noindex,nofollow"><meta http-equiv="Content-Security-Policy" content="default-src &apos;none&apos;; script-src &apos;self&apos; &apos;unsafe-inline&apos;; style-src &apos;self&apos; &apos;unsafe-inline&apos;; img-src &apos;self&apos; data: blob:; font-src &apos;self&apos; data:; connect-src &apos;none&apos;; form-action &apos;none&apos;; base-uri &apos;none&apos;">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script defer src="/bridgeway-ui-preview/page-assets/not-found/recovery.js"></script>
+    <title>Academic Supervisor Portal | Bridgeway</title>
+    <link rel="icon" type="image/svg+xml" href="/bridgeway-ui-preview/assets/bridgeway-support-cap.svg" />
+    
+        <script src="/bridgeway-ui-preview/shared/js/session.js"></script>
+        <script src="/bridgeway-ui-preview/shared/js/api.js"></script>
+        <meta name="bridgeway-user" data-role="Supervisor" data-organization="" data-name="Test Supervisor" />
+    
+<script src="/bridgeway-ui-preview/shared/js/role-navigation.js"></script>
+<script src="/bridgeway-ui-preview/shared/js/portal-theme-init.js"></script>
+  
+  
+  <meta name="description" content="Bridgeway Academic Supervisor Portal — Review weekly student logbooks, verify training hours, and view company evaluations.">
+
+    
+  
+  
+
+  
+
+  <link rel="stylesheet" href="/bridgeway-ui-preview/shared/css/base.css">
+
+  <link rel="stylesheet" href="/bridgeway-ui-preview/shared/css/navigation.css">
+  <link rel="stylesheet" href="/bridgeway-ui-preview/shared/css/portal-enhancements.css">
+
+<link rel="stylesheet" href="/bridgeway-ui-preview/page-assets/supervisor-dashboard/supervisor-dashboard.css">
+  <link rel="stylesheet" href="/bridgeway-ui-preview/shared/css/evaluation-radar.css">
+  <link rel="stylesheet" href="/bridgeway-ui-preview/shared/css/portal-motion.css">
+  <link rel="stylesheet" href="/bridgeway-ui-preview/shared/css/interactions.css">
+<link rel="stylesheet" href="/bridgeway-ui-preview/shared/css/portal-ux.css">
+<link rel="stylesheet" href="/bridgeway-ui-preview/shared/css/ticket-button.css"><link rel="stylesheet" href="/bridgeway-ui-preview/shared/css/bridgeway-kinetic.css">  <link rel="stylesheet" href="/bridgeway-ui-preview/shared/css/typography.css">
+<link rel="stylesheet" href="/bridgeway-ui-preview/shared/css/internship-journey.css">
+<link rel="stylesheet" href="/bridgeway-ui-preview/shared/css/portal-usability.css"><link rel="stylesheet" href="/bridgeway-ui-preview/shared/css/signatures.css">
+  <link rel="stylesheet" href="/bridgeway-ui-preview/shared/css/dashboard-overview.css">
+  <link rel="stylesheet" href="/bridgeway-ui-preview/shared/css/interface-craft.css">
+
+  <script src="/bridgeway-ui-preview/shared/js/bridgeway-kinetic.js"></script>
+
+    <link rel="stylesheet" href="/bridgeway-ui-preview/shared/css/chat.css" />
+    <link rel="stylesheet" href="/bridgeway-ui-preview/shared/css/wide-display.css" />
+    <script defer src="/bridgeway-ui-preview/shared/js/chat.js"></script>
+</head>
+<body id="page-supervisor-dashboard" class="portal-layout dashboard-reference company-workspace portal-unified platform-rework" data-portal-role="supervisor">
+    <svg class="sprite" aria-hidden="true" focusable="false">
+    <defs>
+      <g id="mascot-art" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M20 62 C20 2 100 2 100 62" fill="none" stroke="#5b6b8c" stroke-width="6"/>
+        <path d="M20 62 C20 2 100 2 100 62" fill="none" stroke="#9aaccf" stroke-width="1.6" transform="translate(0 -1.4)"/>
+        <path d="M103 82 C103 96 88 98 78 96" fill="none" stroke="#4b5a78" stroke-width="3.4"/>
+        <rect x="67" y="92" width="13" height="8" rx="4" fill="#4b5a78" stroke="#16335d" stroke-width="2"/>
+        <rect x="9" y="54" width="17" height="30" rx="8" fill="#7587ab" stroke="#16335d" stroke-width="2.4"/>
+        <rect x="9" y="54" width="7" height="30" rx="3.5" fill="#4b5a78"/>
+        <rect x="94" y="54" width="17" height="30" rx="8" fill="#7587ab" stroke="#16335d" stroke-width="2.4"/>
+        <rect x="104" y="54" width="7" height="30" rx="3.5" fill="#4b5a78"/>
+        <path d="M31 50 L60 61 L89 50 V70 C89 84 31 84 31 70 Z" fill="#2f6be0" stroke="#16335d" stroke-width="2.4"/>
+        <path d="M60 62 L88 51.5 V70 C88 80 74 83 60 83 Z" fill="#1f4fb8"/>
+        <path d="M10 40 L60 58 L110 40 V45 L60 63 L10 45 Z" fill="#c4d1ea" stroke="#16335d" stroke-width="2.4"/>
+        <path d="M10 40 L60 22 L110 40 L60 58 Z" fill="#ffffff" stroke="#16335d" stroke-width="2.4"/>
+        <path d="M12 40 L60 23.5 L60 56.5 Z" fill="#e9eff9"/>
+        <path d="M60 40 Q76 46 92 41" fill="none" stroke="#f5a623" stroke-width="2.4"/>
+        <circle cx="60" cy="40" r="3.4" fill="#f5a623" stroke="#16335d" stroke-width="1.6"/>
+        <path d="M92 41 V57" fill="none" stroke="#f5a623" stroke-width="2.4"/>
+        <path d="M88.5 56 H95.5 L97 69 H87 Z" fill="#f5a623" stroke="#16335d" stroke-width="2"/>
+      </g>
+    </defs>
+  </svg>
+
+  <div class="bw-company-layout"><aside class="bw-masar-sidebar" aria-label="Supervisor navigation"><div class="bw-masar-top"><div class="bw-masar-header">
+          <a href="/bridgeway-ui-preview/" class="bw-masar-brand" title="Bridgeway Home">
+            <svg class="logo logo--nav" viewBox="0 0 400 232" role="img" aria-label="Bridgeway">
+              <defs>
+                <linearGradient id="ul-nav" x1="0" x2="1">
+                  <stop offset="0" stop-color="#2563EB"/>
+                  <stop offset="1" stop-color="#6366F1"/>
+                </linearGradient>
+              </defs>
+              <g stroke="#60A5FA" stroke-width="2.2" stroke-linecap="round">
+                <line x1="41.2" y1="110.7" x2="41.2" y2="118"/><line x1="60.8" y1="101.3" x2="60.8" y2="118"/>
+                <line x1="78.8" y1="87.7" x2="78.8" y2="118"/><line x1="95.2" y1="69.9" x2="95.2" y2="118"/>
+                <line x1="125.0" y1="63.6" x2="125.0" y2="118"/><line x1="140.0" y1="76.3" x2="140.0" y2="118"/>
+                <line x1="155.0" y1="86.3" x2="155.0" y2="118"/><line x1="170.0" y1="93.3" x2="170.0" y2="118"/>
+                <line x1="185.0" y1="97.6" x2="185.0" y2="118"/><line x1="200.0" y1="99.0" x2="200.0" y2="118"/>
+                <line x1="215.0" y1="97.6" x2="215.0" y2="118"/><line x1="230.0" y1="93.3" x2="230.0" y2="118"/>
+                <line x1="245.0" y1="86.3" x2="245.0" y2="118"/><line x1="260.0" y1="76.3" x2="260.0" y2="118"/>
+                <line x1="275.0" y1="63.6" x2="275.0" y2="118"/><line x1="304.8" y1="69.9" x2="304.8" y2="118"/>
+                <line x1="321.2" y1="87.7" x2="321.2" y2="118"/><line x1="339.2" y1="101.3" x2="339.2" y2="118"/>
+                <line x1="358.8" y1="110.7" x2="358.8" y2="118"/>
+              </g>
+              <path d="M20,116 Q75,108 110,48 Q200,150 290,48 Q325,108 380,116" fill="none" stroke="#60A5FA" stroke-width="4" stroke-linecap="round"/>
+              <rect x="12" y="118" width="376" height="8" rx="3" fill="#2563EB"/>
+              <g fill="#2563EB">
+                <g><path d="M110 28 L116 46 L116 152 L104 152 L104 46 Z"/><rect x="99" y="68" width="22" height="6" rx="2"/><rect x="100" y="148" width="20" height="7" rx="2"/></g>
+                <g><path d="M290 28 L296 46 L296 152 L284 152 L284 46 Z"/><rect x="279" y="68" width="22" height="6" rx="2"/><rect x="280" y="148" width="20" height="7" rx="2"/></g>
+              </g>
+              <g class="logo__cap">
+                <path class="logo__cap-base" d="M172 62 L172 80 Q200 93 228 80 L228 62 Q200 72 172 62 Z" fill="#1D4ED8"/>
+                <polygon class="logo__cap-board" points="200,38 252,56 200,74 148,56" fill="#0F172A"/>
+                <g class="logo__cap-tassel">
+                  <path d="M200 56 L246 57.5 L246 78" stroke="#F59E0B" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+                  <circle cx="200" cy="56" r="3" fill="#F59E0B"/>
+                  <path d="M242.5 76 L249.5 76 L251 89 L241 89 Z" fill="#F59E0B"/>
+                </g>
+              </g>
+              <text class="logo__word" x="200" y="202" text-anchor="middle" font-family="Montserrat,'Segoe UI',Arial,sans-serif" font-weight="800" font-size="54" fill="#0F172A">Bridgeway</text>
+              <rect class="logo__ul" x="203.13" y="212" width="118.53" height="6" rx="3" fill="url(#ul-nav)"/>
+            </svg>
+          </a>
+          <button type="button" class="bw-masar-toggle" id="bwSidebarToggle" aria-label="Toggle Sidebar Menu">
+            <i class="bi bi-list"></i>
+          </button>
+        </div><div class="portal-role-label">Supervisor</div>
+<nav class="bw-masar-nav"><button type="button" class="bw-masar-item bw-tab-btn is-active" data-tab="tab-roster">
+          <i class="bi bi-people" aria-hidden="true"></i><span>Assigned students</span>
+          <span class="bw-tab-badge">2</span>
+        </button>
+        <a class="bw-masar-item" href="/bridgeway-ui-preview/Supervisor/EarlyWarning.html"><i class="bi bi-heart-pulse" aria-hidden="true"></i><span>Early warning</span></a>
+        <button type="button" class="bw-masar-item bw-tab-btn" data-tab="tab-reports">
+          <i class="bi bi-calendar3" aria-hidden="true"></i><span>Weekly reports</span>
+          <span class="bw-tab-badge" id="tabBadgeMissingReports">1</span>
+        </button><button type="button" class="bw-masar-item bw-tab-btn" data-tab="tab-endorsement">
+          <i class="bi bi-check2-square" aria-hidden="true"></i><span>Evaluations</span>
+
+        </button></nav>
+</div><div class="bw-masar-bottom-group"><div class="bw-masar-divider"></div><div class="bw-masar-bottom"><a class="bw-masar-link" href="/bridgeway-ui-preview/"><i class="bi bi-person-circle" aria-hidden="true"></i><span>Account</span></a><button type="button" class="bw-masar-link bw-masar-btn-link" id="bwThemeToggle"><i class="bi bi-moon-stars" id="bwThemeIcon" aria-hidden="true"></i><span id="bwThemeText">Dark Mode</span></button><a class="bw-masar-link" href="/bridgeway-ui-preview/"><i class="bi bi-box-arrow-right" aria-hidden="true"></i><span>Logout</span></a></div></div></aside>
+<main class="bw-company-content bw-main-content"><header class="company-topbar"><div class="company-breadcrumb">Workspace <span>/</span> <strong id="portalRoleLabel">Supervisor</strong></div><div class="company-account-wrap"><button type="button" class="company-account" id="portalAccountToggle" aria-expanded="false" aria-controls="portalAccountDropdown" aria-label="Account options"><span class="company-monogram" id="portalInitials">TS</span><span id="portalAccountName">Test Supervisor</span><i class="bi bi-chevron-down" aria-hidden="true"></i></button><nav class="company-account-dropdown" id="portalAccountDropdown" aria-label="Account options" hidden><a href="/bridgeway-ui-preview/" data-portal-profile>Account profile</a><a href="/bridgeway-ui-preview/" class="company-account-logout">Logout</a></nav></div></header>
+
+
+    <section class="bw-page-header supervisor-page-heading" aria-label="Page heading">
+      <h1 class="bw-title">My students</h1>
+      <div id="supervisorHeadingTools" class="supervisor-heading-tools"></div>
+    </section>
+
+    <section class="bw-kpi-grid" data-dashboard-overview>
+      <div class="bw-kpi-card" data-style="s3" data-onclick="switchTab-tab-roster-1">
+        <div class="bw-kpi-icon icon--blue">
+          <i class="bi bi-people-fill"></i>
+        </div>
+        <div class="bw-kpi-info">
+          <div class="bw-kpi-value" id="supervisedStudentsMetric" data-insight-count="students">—</div>
+          <div class="bw-kpi-label">Placements in your scope</div>
+          <div class="bw-kpi-desc">Assigned to you</div>
+        </div>
+      </div>
+
+      <div class="bw-kpi-card" data-style="s3" data-onclick="switchTab-tab-reports-2">
+        <div class="bw-kpi-icon icon--green">
+          <i class="bi bi-check2-circle"></i>
+        </div>
+        <div class="bw-kpi-info">
+          <div class="bw-kpi-value" id="submittedReportsMetric" data-insight-count="submittedReports">—</div>
+          <div class="bw-kpi-label">Reports Submitted</div>
+          <div class="bw-kpi-desc">Across assigned placements</div>
+        </div>
+      </div>
+
+      <div class="bw-kpi-card">
+        <div class="bw-kpi-icon icon--indigo">
+          <i class="bi bi-clock-history"></i>
+        </div>
+        <div class="bw-kpi-info">
+          <div class="bw-kpi-value" id="reportedHoursMetric" data-insight-count="verifiedHours">—</div>
+          <div class="bw-kpi-label">Verified hours</div>
+          <div class="bw-kpi-desc">Across assigned placements</div>
+        </div>
+      </div>
+
+      <div class="bw-kpi-card" data-style="s3" data-onclick="switchTab-tab-reports-2">
+        <div class="bw-kpi-icon icon--amber">
+          <i class="bi bi-exclamation-triangle-fill"></i>
+        </div>
+        <div class="bw-kpi-info">
+          <div class="bw-kpi-value" id="kpiPendingReports" data-insight-count="reportsInReview">—</div>
+          <div class="bw-kpi-label">Reports to Review</div>
+          <div class="bw-kpi-desc">Awaiting Your Review</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bw-dashboard-workspace">
+
+      <div class="bw-tab-panel is-active" id="tab-roster" data-server-training>
+        <div class="bw-card-panel">
+
+          <div class="bw-card-panel-header" data-style="s4">
+            <div>
+              <div class="bw-card-panel-title">
+                <i class="bi bi-person-lines-fill text-primary"></i>
+                <span>Assigned students</span>
+              </div>
+              <div data-style="s5">
+                Student placements and verified training progress
+              </div>
+            </div>
+
+            <div data-style="s6">
+              <div class="bw-search-input-wrap" data-style="s7">
+                <i class="bi bi-search bw-search-icon"></i>
+                <input type="text" id="rosterSearchInput" class="bw-search-input" placeholder="Search student, company, or role" aria-label="Search students">
+              </div>
+              <span class="bw-badge bw-badge-purple"></span>
+            </div>
+          </div>
+
+          <div class="bw-table-responsive supervisor-roster-table">
+            <table class="bw-table" id="supervisedStudentsTable">
+              <thead>
+                <tr>
+                  <th>Student</th>
+                  <th>Internship</th>
+                  <th>Host company</th>
+                  <th>Training progress</th>
+                  <th>Standing</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+          <p id="supervisorRosterState" class="portal-muted" role="status"></p>
+          <button id="supervisorRosterRetry" type="button" class="cycle-button" hidden>Retry</button>
+        </div>
+      </div>
+
+      <div class="bw-tab-panel" id="tab-reports">
+        <div class="supervisor-evaluations">
+          <section class="bw-card-panel evaluation-directory" aria-labelledby="reportDirectoryTitle">
+            <h2 id="reportDirectoryTitle">Assigned students</h2><p class="portal-muted">Company-submitted weekly reports</p>
+            <label class="bw-form-label" for="supervisorReportSearch">Find a student</label><input class="bw-input" type="search" id="supervisorReportSearch" placeholder="Name, company, or internship">
+            <p id="supervisorReportCount" class="portal-muted" role="status"></p><div id="supervisorReportStudents" class="evaluation-student-list"></div>
+            <p id="supervisorReportEmpty" class="portal-muted" hidden>No matching students. Try another name, company, or internship.</p>
+          </section>
+          <section class="supervisor-selection-prompt" id="supervisorReportPrompt"><i class="bi bi-journal-text" aria-hidden="true"></i><h2>Select a student</h2><p>Choose an assigned student to review their weekly reports, training hours, and submitted work.</p></section>
+          <div id="supervisorReportDetail" hidden>
+            <button type="button" class="supervisor-change-student" id="clearSupervisorReport">Change student</button>
+            <section id="supervisorWeeklyReview" class="cycle-training"></section>
+          </div>
+        </div>
+      </div>
+
+      <section class="bw-tab-panel" id="tab-endorsement" aria-label="Company evaluations and academic assessments">
+<div class="supervisor-evaluations">
+<section class="bw-card-panel evaluation-directory" aria-labelledby="evaluationDirectoryTitle">
+<h2 id="evaluationDirectoryTitle">Assigned students</h2><p class="portal-muted">Company end-of-term evaluations</p>
+<label class="bw-form-label" for="supervisorEvaluationSearch">Find a student</label><input class="bw-input" type="search" id="supervisorEvaluationSearch" placeholder="Name, company, or internship">
+<p id="supervisorEvaluationCount" class="portal-muted" role="status"></p><div id="supervisorEvaluationStudents" class="evaluation-student-list"></div>
+<p id="supervisorEvaluationEmpty" class="portal-muted" hidden>No matching students. Try another name, company, or internship.</p></section>
+<section class="supervisor-selection-prompt" id="supervisorEvaluationPrompt"><i class="bi bi-clipboard-check" aria-hidden="true"></i><h2>Select a student</h2><p>Choose a placement to review the company evaluation and prepare an academic assessment.</p></section>
+<section class="bw-card-panel evaluation-detail" aria-labelledby="supervisorEvaluationName" hidden>
+<button type="button" class="supervisor-change-student" id="clearSupervisorEvaluation">Change student</button>
+<div id="supervisorAssessment"></div>
+</section>
+</div>
+</section>
+      <section class="bw-tab-panel" id="tab-progress-monitor"></section>
+    </section>
+  </main></div>
+
+
+    <div class="bw-chat-dock">
+    <button type="button" class="bw-chat-launch" id="bw-chat-launch" aria-haspopup="dialog" aria-controls="bw-chat" aria-expanded="false">
+        <svg class="bw-chat-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 3.5V17h0A1.5 1.5 0 0 1 4 15.5z"/><path d="M8.5 9.5h7M8.5 12.5h4.5"/></svg>
+        <span>Help</span>
+    </button>
+</div>
+<dialog class="bw-chat" id="bw-chat" aria-labelledby="bw-chat-title" data-ux-skip>
+    <header class="bw-chat-header">
+        <span class="bw-chat-avatar" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 4.5l9 3.5-9 3.5L3 8z" fill="currentColor"/><path d="M7 10v4.2c0 1.3 2.2 2.8 5 2.8s5-1.5 5-2.8V10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M19.5 8.6v5.2" stroke="#f59e0b" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </span>
+        <div class="bw-chat-heading">
+            <h2 id="bw-chat-title">Bridgeway Help</h2>
+            <p>Answers about using Bridgeway</p>
+        </div>
+        <button type="button" class="bw-chat-icon-btn bw-chat-reset" aria-label="Start a new chat" title="New chat" hidden>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>
+        </button>
+        <button type="button" class="bw-chat-icon-btn bw-chat-close" aria-label="Close chat" title="Close">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+    </header>
+    <div class="bw-chat-messages" role="log" aria-label="Conversation" aria-live="polite" tabindex="0">
+        <section class="bw-chat-welcome" aria-labelledby="bw-chat-welcome-title">
+            <h3 id="bw-chat-welcome-title">Hi, how can we help?</h3>
+            <p>Ask how something works in Bridgeway. Help explains the steps; it can't see your records or make changes.</p>
+            <div class="bw-chat-starters" role="group" aria-label="Suggested questions">
+                    <button type="button" data-ask="How do I verify a weekly report?">
+                        <span>How do I verify a weekly report?</span>
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                    </button>
+                    <button type="button" data-ask="How do I request a revision?">
+                        <span>How do I request a revision?</span>
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                    </button>
+                    <button type="button" data-ask="How do I submit an academic assessment?">
+                        <span>How do I submit an academic assessment?</span>
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                    </button>
+            </div>
+        </section>
+    </div>
+    <p class="bw-chat-sr" role="status"></p>
+    <form class="bw-chat-form" novalidate data-ux-skip>
+        <textarea name="question" rows="1" data-portal-count="own" aria-label="Your question" placeholder="Ask a question…" maxlength="1500" dir="auto" autocomplete="off" required></textarea>
+        <button type="submit" aria-label="Send" disabled>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+        </button>
+    </form>
+    <div class="bw-chat-foot">
+        <small class="bw-chat-note">Answers can be wrong. For account issues, use Support.</small>
+        <small class="bw-chat-count" aria-hidden="true" hidden></small>
+    </div>
+</dialog>
+
+    
+<script src="/bridgeway-ui-preview/shared/js/portal.js"></script>
+
+  <script src="/bridgeway-ui-preview/shared/js/navigation.js"></script>
+  <script src="/bridgeway-ui-preview/shared/js/evaluation-radar.js"></script>
+  <script src="/bridgeway-ui-preview/shared/js/placement-end.js"></script><script src="/bridgeway-ui-preview/shared/js/signature-pad.js"></script><script src="/bridgeway-ui-preview/shared/js/completion-returns.js"></script><script src="/bridgeway-ui-preview/shared/js/certificate.js"></script><script src="/bridgeway-ui-preview/page-assets/supervisor-dashboard/supervisor-dashboard.js"></script>
+<script src="/bridgeway-ui-preview/shared/js/portal-navigation.js"></script><script src="/bridgeway-ui-preview/shared/js/account-security.js"></script><script src="/bridgeway-ui-preview/shared/js/enhancements.js"></script>
+
+  <script src="/bridgeway-ui-preview/shared/js/interactions.js"></script>
+  <script src="/bridgeway-ui-preview/shared/js/portal-motion.js"></script>
+  <script src="/bridgeway-ui-preview/shared/js/portal-ux.js"></script>
+  <script src="/bridgeway-ui-preview/shared/js/report-visibility.js"></script><script src="/bridgeway-ui-preview/shared/js/workbook-download.js"></script><script src="/bridgeway-ui-preview/shared/js/training-hours.js"></script><script src="/bridgeway-ui-preview/shared/js/workspace-cycle.js"></script>
+  
+
+<script src="/bridgeway-ui-preview/shared/js/sidebar-activity.js"></script>
+<link rel="stylesheet" href="/bridgeway-ui-preview/shared/css/weekly-tasks.css"><script src="/bridgeway-ui-preview/shared/js/weekly-tasks.js"></script><script src="/bridgeway-ui-preview/shared/js/progress-relations.js"></script>
+<script src="/bridgeway-ui-preview/shared/js/supervisor-training.js"></script>
+<script src="/bridgeway-ui-preview/shared/js/portal-usability.js"></script>
+<script src="/bridgeway-ui-preview/shared/js/dashboard-overview.js"></script>
+<link rel="stylesheet" href="/bridgeway-ui-preview/shared/css/dashboard-insights.css">
+<script src="/bridgeway-ui-preview/shared/js/dashboard-insights.js"></script>
+<link rel="stylesheet" href="/bridgeway-ui-preview/shared/css/portal-layout.css">
+<link rel="stylesheet" href="/bridgeway-ui-preview/page-assets/supervisor-dashboard/supervisor-polish.css">
+  <link rel="stylesheet" href="/bridgeway-ui-preview/shared/css/internal-platform.css">
+  <script src="/bridgeway-ui-preview/shared/js/internal-platform.js"></script>
+  <link rel="stylesheet" href="/bridgeway-ui-preview/shared/css/workspace-tools.css"><link rel="stylesheet" href="/bridgeway-ui-preview/shared/css/placement-end.css">
+  <script src="/bridgeway-ui-preview/shared/js/workspace-tools.js"></script>
+  <script src="/bridgeway-ui-preview/shared/js/product-system.js"></script>
+  <link rel="stylesheet" href="/bridgeway-ui-preview/shared/css/progress-monitor.css">
+<link rel="stylesheet" href="/bridgeway-ui-preview/shared/css/responsive.css">
+<link rel="stylesheet" href="/bridgeway-ui-preview/shared/css/workspace-header.css">
+<link rel="stylesheet" href="/bridgeway-ui-preview/shared/css/attendance.css">
+<script src="/bridgeway-ui-preview/shared/vendor/attendance/qrcode.js"></script>
+<script src="/bridgeway-ui-preview/shared/vendor/attendance/jsQR.js"></script>
+<script src="/bridgeway-ui-preview/shared/js/attendance.js"></script>
+<link rel="stylesheet" href="/bridgeway-ui-preview/shared/css/supervisor-meetings.css">
+<script src="/bridgeway-ui-preview/shared/js/supervisor-meetings-model.js"></script>
+<script src="/bridgeway-ui-preview/shared/js/supervisor-meetings.js"></script>
+
+</body>
+</html>

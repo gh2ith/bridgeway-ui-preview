@@ -1,0 +1,40 @@
+/* Student profile, on its own page and inside the student workspace (#tab-profile).
+   Layout comes from /shared/css/profile-sheet.css; this file styles the CV picker only. */
+.student-profile-embedded .student-pf { margin-top: 24px; }
+
+.student-pf .cv-upload-area { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 24px 16px; border: 1px dashed var(--bw-border); border-radius: 12px; background: var(--bw-bg); text-align: center; }
+.student-pf .cv-upload-area:is(:hover, :focus-within) { border-color: var(--bw-primary); background: var(--bw-primary-light); }
+.student-pf .cv-upload-area > i { color: var(--bw-primary); font-size: 28px; line-height: 1; }
+.student-pf .cv-upload-area label { margin: 0; font-size: 15px; font-weight: 600; }
+.student-pf .cv-upload-area > span { color: var(--bw-text-secondary); font-size: 13px; }
+.student-pf .cv-upload-area input { width: 100%; max-width: 360px; min-width: 0; margin-top: 6px; color: var(--bw-text-secondary); font-size: 13px; }
+.student-pf .cv-upload-area input::file-selector-button { min-height: 40px; margin-right: 10px; padding: 8px 14px; border: 1px solid var(--bw-border); border-radius: 8px; background: var(--bw-surface); color: var(--bw-text); font: inherit; cursor: pointer; }
+.student-pf .student-cv-file { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 16px; margin: 16px 0 8px; }
+.student-pf #studentCvStatus { margin: 0; color: var(--bw-text); font-size: 14px; overflow-wrap: anywhere; }
+.student-pf #studentCvFeedback { margin: 8px 0 0; color: var(--bw-text-secondary); font-size: 13px; overflow-wrap: anywhere; }
+.student-pf #studentCvFeedback:empty { display: none; }
+.student-pf .student-cv .pf-help { margin: 0; }
+
+/* Give the identity and details panels room for larger text on TV-sized viewports. */
+@media (min-width:2560px) {
+  body#page-student-profile .student-pf {
+    --pf-gap:clamp(24px,1vw,38px);
+    grid-template-columns:clamp(350px,18%,430px) minmax(0,1fr);
+    column-gap:var(--pf-gap);
+  }
+  body#page-student-profile .student-pf :is(.pf-head,.pf-section) { padding:32px; }
+  body#page-student-profile .student-pf .pf-avatar {
+    width:112px;
+    height:112px;
+    font-size:42px;
+  }
+  body#page-student-profile .student-pf h2 { font-size:var(--student-wide-heading)!important; }
+  body#page-student-profile .student-pf :is(h3,p,dd,.pf-edit) { font-size:var(--student-wide-text); }
+  body#page-student-profile .student-pf .bw-input { font-size:var(--student-wide-text)!important; }
+  body#page-student-profile .student-pf :is(dt,label,.pf-badge,.pf-chips li,.pf-checks li,.cv-upload-area > span,.cv-upload-area input) {
+    font-size:var(--student-wide-label);
+  }
+  body#page-student-profile .student-pf :is(.pf-edit,input.bw-input) { min-height:var(--student-wide-control); }
+  body#page-student-profile .student-pf .cv-upload-area input { max-width:540px; }
+  body#page-student-profile .student-pf .cv-upload-area input::file-selector-button { min-height:var(--student-wide-control); }
+}
