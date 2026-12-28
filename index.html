@@ -1,8 +1,246 @@
-<!doctype html><meta charset=utf-8><meta name="robots" content="noindex,nofollow"><meta http-equiv="Content-Security-Policy" content="default-src &apos;none&apos;; script-src &apos;self&apos; &apos;unsafe-inline&apos;; style-src &apos;self&apos; &apos;unsafe-inline&apos;; img-src &apos;self&apos; data: blob:; font-src &apos;self&apos; data:; connect-src &apos;none&apos;; form-action &apos;none&apos;; base-uri &apos;none&apos;"><meta name=viewport content="width=device-width,initial-scale=1"><title>Bridgeway preview</title>
-<style>body{font:16px/1.6 system-ui;color:#142843;background:#f5f8fc;max-width:680px;margin:6vh auto;padding:16px}a{display:block;padding:16px;margin:12px 0;border:1px solid #dae3ef;border-radius:12px;background:white;color:#2153be;text-decoration:none;font-weight:600}a:hover{border-color:currentColor}small{display:block;color:#435876;font-weight:400}</style>
-<h1>Bridgeway preview</h1><p>Synthetic data only. Open a view in a new tab. Refresh that tab to reset its fixtures.</p>
-<a target="_blank" href="/bridgeway-ui-preview/Supervisor/EarlyWarning.html">Supervisor · Early warning<small>Expand Maya Hassan to see signals and follow-up actions.</small></a>
-<a target="_blank" href="/bridgeway-ui-preview/Student/Dashboard.html#tab-tickets">Student · Support<small>Report an issue, enter a subject and description, then submit.</small></a>
-<a target="_blank" href="/bridgeway-ui-preview/Supervisor/Dashboard.html#tab-reports">Supervisor · Weekly reports<small>Select Maya Hassan and review Week 3.</small></a>
-<a target="_blank" href="/bridgeway-ui-preview/Company/Dashboard.html#tab-weekly-reports">Company · Weekly training<small>Select Maya Hassan. Expand the design task in Week 4.</small></a>
-<a target="_blank" href="/bridgeway-ui-preview/Platform/Dashboard.html#platform-publications">Platform Admin · Listing review<small>Open the row actions for Product Design Intern and choose View.</small></a>
+<!doctype html>
+<html lang="en" data-page="home" data-password-minimum="12" data-account-invitations="false">
+<head>
+    <meta name="robots" content="noindex,nofollow">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' data: blob:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script defer src="page-assets/not-found/recovery.js"></script>
+    <title>Bridgeway &#x2014; Your Bridge to the Future</title>
+    <link rel="icon" type="image/svg+xml" href="assets/bridgeway-support-cap.svg" />
+    
+    
+  <meta name="description" content="Bridgeway runs college internships from the first application to the certificate, with every training week verified by an academic supervisor.">
+  <meta property="og:title" content="Bridgeway: every internship hour, verified">
+  <meta property="og:description" content="Apply to companies, train on a weekly plan and finish with every hour verified.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#1f56e0">
+  <script src="shared/js/local-workspace.js"></script>
+  <script src="shared/js/theme-init.js"></script>
+  <script src="page-assets/home/home-theme.js"></script>
+  
+  
+  
+  <link rel="stylesheet" href="page-assets/home/home.css">
+  <script type="application/ld&#x2B;json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I get a Bridgeway account?","acceptedAnswer":{"@type":"Answer","text":"There\u0027s no public sign up. Your college administrator creates student and supervisor accounts, and the platform admin creates company and college accounts. Once yours exists, sign in with the email your college has on file."}},{"@type":"Question","name":"Can I apply to more than one internship?","acceptedAnswer":{"@type":"Answer","text":"Yes. You can compare multiple offers. Accepting one closes your other open applications and offers. Declining only affects that offer."}},{"@type":"Question","name":"Does my academic supervisor approve my application?","acceptedAnswer":{"@type":"Answer","text":"No. The company decides whether to send an offer. You choose whether to accept it. Your supervisor reviews your training once it starts."}},{"@type":"Question","name":"Why can\u0027t I apply to some listings?","acceptedAnswer":{"@type":"Answer","text":"Your college has one training program with required hours and weeks. If a company\u0027s schedule doesn\u0027t meet it, Bridgeway blocks the application and tells you which requirement isn\u0027t met."}},{"@type":"Question","name":"Who writes the weekly reports?","acceptedAnswer":{"@type":"Answer","text":"The host company. It reviews your tasks and submits each week. Your academic supervisor then verifies the hours or asks for a revision."}},{"@type":"Question","name":"When does the next training week open?","acceptedAnswer":{"@type":"Answer","text":"As soon as the company submits the previous week\u0027s report. It doesn\u0027t wait for your supervisor to verify it."}},{"@type":"Question","name":"Does attendance change my training hours?","acceptedAnswer":{"@type":"Answer","text":"No. Attendance records your check ins and check outs. It never adds, removes or verifies training hours."}},{"@type":"Question","name":"What do I need to finish my internship?","acceptedAnswer":{"@type":"Answer","text":"Every agreed weekly report verified, your required hours met, all tasks completed, the company\u0027s evaluation, your supervisor\u0027s academic assessment and your college\u0027s confirmation."}}]}</script>
+
+    <link rel="stylesheet" href="shared/css/chat.css" />
+    <link rel="stylesheet" href="shared/css/wide-display.css" />
+    <script defer src="shared/js/chat.js"></script>
+</head>
+<body id="page-home" class="" data-portal-role="">
+    
+<a class="skip" href="#main">Skip to content</a>
+<div class="sky" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<canvas id="field" aria-hidden="true"></canvas>
+
+<header class="nav">
+  <a class="brand" href="#top" aria-label="Bridgeway home">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><rect class="tile" width="40" height="40" rx="11"/><path class="skull" d="M11.5 19.5v6.2c5.2 3.4 11.8 3.4 17 0v-6.2L20 22.6z"/><path class="board" d="M20 9.5 34.5 15.6 20 21.7 5.5 15.6z"/><path class="cord" d="M20 15.6 31.6 17v8.2" fill="none" stroke-width="1.6" stroke-linecap="round"/><path class="tassel" d="M30.2 24.6h2.8l.7 5.4h-4.2z"/></svg>
+    <span>Bridgeway</span>
+  </a>
+  <nav id="links" aria-label="Main">
+    <a href="#how">How it works</a>
+    <a href="#people">Who does what</a>
+    <a href="#internships">Internships</a>
+    <a href="#join">Colleges and companies</a>
+    <a href="#questions">Questions</a>
+  </nav>
+  <button class="icon" id="theme" type="button" aria-label="Switch between light and dark">
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg>
+  </button>
+  <a class="btn btn--sm" href="preview.html">Sign in</a>
+  <button class="icon burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="links"><i></i><i></i></button>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <h1><span class="ln"><span>Every</span></span> <span class="ln"><span>internship</span></span> <span class="ln"><span>hour, verified</span></span></h1>
+    <div class="hero__foot">
+      <p>Bridgeway runs college internships from the first application to the certificate. Your academic supervisor confirms each week before it counts.</p>
+      <div class="row">
+        <a class="btn" href="preview.html">Sign in to Bridgeway</a>
+        <a class="btn btn--ghost" href="#how">See how it works</a>
+      </div>
+    </div>
+    <div class="proof" aria-hidden="true">
+      <div class="proof__who"><span class="proof__face">SA</span><span><b>Sarah Ahmad</b><small>Week <span class="proof__wk">6</span> report</small></span></div>
+      <p class="proof__state"><i></i><span>Submitted by the company</span></p>
+      <div class="proof__hours"><b class="proof__num">75</b><span>of 120 hours verified</span></div>
+      <div class="proof__weeks"><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="wait now"></i><i class=""></i><i class=""></i></div>
+    </div>
+  </section>
+
+  <section class="story" id="how" aria-label="How it works">
+    <div class="story__pin">
+      <article class="step is-on">
+        <h2>Apply where the schedule fits your program</h2>
+        <p>Bridgeway checks each internship against your college's required hours and weeks. Companies send offers, and you decide which one to accept.</p>
+      </article>
+      <article class="step weeks">
+        <h2>Say your program is 120 hours over 8 weeks</h2>
+        <p class="week" aria-hidden="true">Week <span class="roll"><span><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i></span></span></p>
+        <ol>
+            <li><b><span>Orientation &amp; environment</span></b><p><span>Week 1 is open from the start. Your company sets the tasks.</span></p></li>
+            <li><b><span>Data foundations</span></b><p><span>Each new week opens when the company submits the one before.</span></p></li>
+            <li><b><span>Application development</span></b><p><span>Hand in your work as a description, a link or a PDF.</span></p></li>
+            <li><b><span>Testing &amp; deployment</span></b><p><span>The company reviews every task and can ask for changes.</span></p></li>
+            <li><b><span>Integration &amp; quality</span></b><p><span>A week is submitted only when all its tasks are completed.</span></p></li>
+            <li><b><span>Endpoints &amp; evaluation</span></b><p><span>Your supervisor checks the report and verifies the week&#x27;s hours.</span></p></li>
+            <li><b><span>Delivery &amp; documentation</span></b><p><span>If something is missing, the supervisor asks for a revision.</span></p></li>
+            <li><b><span>Handover &amp; reflection</span></b><p><span>Once the last report is verified, your required hours are complete.</span></p></li>
+        </ol>
+        <p class="count" aria-hidden="true"><b id="hours">0</b> of 120 hours verified</p>
+      </article>
+      <article class="step">
+        <h2>Finish with a certificate from your college</h2>
+        <p>Your college reviews the company's evaluation and the academic assessment, then approves completion.</p>
+      </article>
+      <div class="ticks" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+  </section>
+
+  <div class="sheet" data-ridge>
+    <section class="people" id="people">
+      <h2 class="big" data-words>Five people, each signing off their own part</h2>
+      <div class="stack">
+        <article class="card card--blue">
+          <div class="card__text"><h3>Student</h3><p>Applies to as many internships as they like, then follows a weekly plan.</p></div>
+          <div class="shot"><img src="page-assets/home/ui-student.webp" width="1080" height="920" alt="Student screen: 75 of 120 training hours verified, with a plan for each week" loading="lazy" decoding="async"></div>
+        </article>
+        <article class="card card--navy">
+          <div class="card__text"><h3>Platform admin</h3><p>Checks every listing before students can see it.</p></div>
+          <div class="shot"><img src="page-assets/home/ui-platform.webp" width="1080" height="920" alt="Platform admin screen: internship listings waiting for review or published" loading="lazy" decoding="async"></div>
+        </article>
+        <article class="card card--sky">
+          <div class="card__text"><h3>Company</h3><p>Chooses its interns and submits a report every week.</p></div>
+          <div class="shot"><img src="page-assets/home/ui-company.webp" width="900" height="760" alt="Company screen: an applicant with buttons to accept, reject or request an interview" loading="lazy" decoding="async"></div>
+        </article>
+        <article class="card card--amber">
+          <div class="card__text"><h3>Academic supervisor</h3><p>Verifies each week's hours or asks the company for a revision.</p></div>
+          <div class="shot"><img src="page-assets/home/ui-supervisor.webp" width="715" height="610" alt="Supervisor screen: weekly reports, five weeks verified and week 6 in review" loading="lazy" decoding="async"></div>
+        </article>
+        <article class="card card--white">
+          <div class="card__text"><h3>College admin</h3><p>Reviews both evaluations, approves completion and issues the certificate.</p></div>
+          <div class="shot review" aria-hidden="true">
+            <ul><li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#2563eb"/><path d="M7 12.4l3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></svg>Company evaluation</li><li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#2563eb"/><path d="M7 12.4l3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></svg>Academic assessment</li><li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#2563eb"/><path d="M7 12.4l3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></svg>College approval</li><li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#2563eb"/><path d="M7 12.4l3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></svg>Certificate issued</li></ul>
+            <div class="cert"><span>Certificate of internship completion</span><b>Sarah Ahmad</b><span>120 verified hours</span><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#2563eb"/><path d="M14 25l7 7 14-15" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></svg></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="jobs" id="internships">
+      <form class="rules">
+        <h2 data-words>Which internships fit your college?</h2>
+        <p>Every college sets its own training rules. Move these and see what you could apply to.</p>
+        <label for="rule-weeks">Minimum length <output for="rule-weeks">8 weeks</output></label>
+        <input id="rule-weeks" type="range" min="8" max="12" value="8">
+        <label for="rule-hours">Weekly limit <output for="rule-hours">15 hours</output></label>
+        <input id="rule-hours" type="range" min="10" max="15" value="15">
+        <p class="fits" role="status">5 of 5 internships fit</p>
+      </form>
+      <ul>
+          <li data-weeks="8" data-hours="15"><a href="preview.html"><b>Full stack .NET intern</b><span>Tech Corp Inc., Amman</span><span class="bars" aria-hidden="true"><i style="--i:0;--h:100%"></i><i style="--i:1;--h:100%"></i><i style="--i:2;--h:100%"></i><i style="--i:3;--h:100%"></i><i style="--i:4;--h:100%"></i><i style="--i:5;--h:100%"></i><i style="--i:6;--h:100%"></i><i style="--i:7;--h:100%"></i></span><span class="why">8 weeks, 15 hours a week</span></a></li>
+          <li data-weeks="10" data-hours="12"><a href="preview.html"><b>Cloud and DevOps trainee</b><span>Aspire Cloud Services, Amman</span><span class="bars" aria-hidden="true"><i style="--i:0;--h:80%"></i><i style="--i:1;--h:80%"></i><i style="--i:2;--h:80%"></i><i style="--i:3;--h:80%"></i><i style="--i:4;--h:80%"></i><i style="--i:5;--h:80%"></i><i style="--i:6;--h:80%"></i><i style="--i:7;--h:80%"></i><i style="--i:8;--h:80%"></i><i style="--i:9;--h:80%"></i></span><span class="why">10 weeks, 12 hours a week</span></a></li>
+          <li data-weeks="8" data-hours="15"><a href="preview.html"><b>Security analyst intern</b><span>Nexus Systems, Irbid</span><span class="bars" aria-hidden="true"><i style="--i:0;--h:100%"></i><i style="--i:1;--h:100%"></i><i style="--i:2;--h:100%"></i><i style="--i:3;--h:100%"></i><i style="--i:4;--h:100%"></i><i style="--i:5;--h:100%"></i><i style="--i:6;--h:100%"></i><i style="--i:7;--h:100%"></i></span><span class="why">8 weeks, 15 hours a week</span></a></li>
+          <li data-weeks="12" data-hours="10"><a href="preview.html"><b>Mobile developer intern</b><span>Levant Fintech, Amman</span><span class="bars" aria-hidden="true"><i style="--i:0;--h:66%"></i><i style="--i:1;--h:66%"></i><i style="--i:2;--h:66%"></i><i style="--i:3;--h:66%"></i><i style="--i:4;--h:66%"></i><i style="--i:5;--h:66%"></i><i style="--i:6;--h:66%"></i><i style="--i:7;--h:66%"></i><i style="--i:8;--h:66%"></i><i style="--i:9;--h:66%"></i><i style="--i:10;--h:66%"></i><i style="--i:11;--h:66%"></i></span><span class="why">12 weeks, 10 hours a week</span></a></li>
+          <li data-weeks="8" data-hours="15"><a href="preview.html"><b>UX design intern</b><span>Wadi Design Studio, Zarqa</span><span class="bars" aria-hidden="true"><i style="--i:0;--h:100%"></i><i style="--i:1;--h:100%"></i><i style="--i:2;--h:100%"></i><i style="--i:3;--h:100%"></i><i style="--i:4;--h:100%"></i><i style="--i:5;--h:100%"></i><i style="--i:6;--h:100%"></i><i style="--i:7;--h:100%"></i></span><span class="why">8 weeks, 15 hours a week</span></a></li>
+      </ul>
+    </section>
+
+    <section class="join" id="join" data-ridge>
+      <div class="head">
+      <h2 class="big" data-words>Bring Bridgeway to your college or company</h2>
+        <button class="btn" type="button" data-ask-join="How can my college or company join Bridgeway?">Ask about joining</button>
+      </div>
+      <div class="join__grid">
+        <div><h3>Colleges</h3><div class="live" aria-hidden="true"><p style="--w:100%"><span>Sarah Ahmad</span><span>120 of 120 hours</span><i></i></p><p style="--w:62%"><span>Lina Haddad</span><span>75 of 120 hours</span><i></i></p><p style="--w:37%"><span>Omar Majed</span><span>45 of 120 hours</span><i></i></p></div><p>Set your required hours and weeks once. Every application is checked against them, and you see each student's progress in one place.</p></div>
+        <div><h3>Companies</h3><div class="live live--weeks" aria-hidden="true"><p style="--i:1"><span>Week 1</span><svg viewBox="0 0 24 24"><path d="M6 12.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></svg></p><p style="--i:2"><span>Week 2</span><svg viewBox="0 0 24 24"><path d="M6 12.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></svg></p><p style="--i:3"><span>Week 3</span><svg viewBox="0 0 24 24"><path d="M6 12.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></svg></p><p style="--i:4"><span>Week 4</span><svg viewBox="0 0 24 24"><path d="M6 12.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></svg></p><p style="--i:5"><span>Week 5</span><svg viewBox="0 0 24 24"><path d="M6 12.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></svg></p><p style="--i:6"><span>Week 6</span><svg viewBox="0 0 24 24"><path d="M6 12.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></svg></p><p style="--i:7"><span>Week 7</span><svg viewBox="0 0 24 24"><path d="M6 12.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></svg></p><p style="--i:8"><span>Week 8</span><svg viewBox="0 0 24 24"><path d="M6 12.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></svg></p></div><p>Post internships, choose your own interns and report each week. Approved listings reach the active partner colleges you select.</p></div>
+      </div>
+    </section>
+
+    <section class="faq" id="questions" data-ridge>
+      <h2 class="big" data-words>Questions students ask</h2>
+      <div>
+          <details name="faq" open="open"><summary>How do I get a Bridgeway account?<i aria-hidden="true"></i></summary><p>There&#x27;s no public sign up. Your college administrator creates student and supervisor accounts, and the platform admin creates company and college accounts. Once yours exists, sign in with the email your college has on file.</p></details>
+          <details name="faq"><summary>Can I apply to more than one internship?<i aria-hidden="true"></i></summary><p>Yes. You can compare multiple offers. Accepting one closes your other open applications and offers. Declining only affects that offer.</p></details>
+          <details name="faq"><summary>Does my academic supervisor approve my application?<i aria-hidden="true"></i></summary><p>No. The company decides whether to send an offer. You choose whether to accept it. Your supervisor reviews your training once it starts.</p></details>
+          <details name="faq"><summary>Why can&#x27;t I apply to some listings?<i aria-hidden="true"></i></summary><p>Your college has one training program with required hours and weeks. If a company&#x27;s schedule doesn&#x27;t meet it, Bridgeway blocks the application and tells you which requirement isn&#x27;t met.</p></details>
+          <details name="faq"><summary>Who writes the weekly reports?<i aria-hidden="true"></i></summary><p>The host company. It reviews your tasks and submits each week. Your academic supervisor then verifies the hours or asks for a revision.</p></details>
+          <details name="faq"><summary>When does the next training week open?<i aria-hidden="true"></i></summary><p>As soon as the company submits the previous week&#x27;s report. It doesn&#x27;t wait for your supervisor to verify it.</p></details>
+          <details name="faq"><summary>Does attendance change my training hours?<i aria-hidden="true"></i></summary><p>No. Attendance records your check ins and check outs. It never adds, removes or verifies training hours.</p></details>
+          <details name="faq"><summary>What do I need to finish my internship?<i aria-hidden="true"></i></summary><p>Every agreed weekly report verified, your required hours met, all tasks completed, the company&#x27;s evaluation, your supervisor&#x27;s academic assessment and your college&#x27;s confirmation.</p></details>
+      </div>
+    </section>
+  </div>
+
+  <section class="finale" id="finale" data-ridge="stage">
+    <h2 data-words>Your bridge to the future</h2>
+    <p>Sign in with the account your administrator created for you.</p>
+    <a class="btn" href="preview.html">Sign in to Bridgeway</a>
+  </section>
+</main>
+<footer class="foot"><span>&copy; 2026 Bridgeway</span><a href="preview.html">Explore the dashboards</a><span>A Masterpiece Project by Ghaith Amora at Orange Coding Academy</span></footer>
+
+
+    <div class="bw-chat-dock">
+    <button type="button" class="bw-chat-launch" id="bw-chat-launch" aria-haspopup="dialog" aria-controls="bw-chat" aria-expanded="false">
+        <svg class="bw-chat-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 3.5V17h0A1.5 1.5 0 0 1 4 15.5z"/><path d="M8.5 9.5h7M8.5 12.5h4.5"/></svg>
+        <span>Help</span>
+    </button>
+</div>
+<dialog class="bw-chat" id="bw-chat" aria-labelledby="bw-chat-title" data-ux-skip>
+    <header class="bw-chat-header">
+        <span class="bw-chat-avatar" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 4.5l9 3.5-9 3.5L3 8z" fill="currentColor"/><path d="M7 10v4.2c0 1.3 2.2 2.8 5 2.8s5-1.5 5-2.8V10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M19.5 8.6v5.2" stroke="#f59e0b" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </span>
+        <div class="bw-chat-heading">
+            <h2 id="bw-chat-title">Bridgeway Help</h2>
+            <p>Answers about using Bridgeway</p>
+        </div>
+        <button type="button" class="bw-chat-icon-btn bw-chat-reset" aria-label="Start a new chat" title="New chat" hidden>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>
+        </button>
+        <button type="button" class="bw-chat-icon-btn bw-chat-close" aria-label="Close chat" title="Close">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+    </header>
+    <div class="bw-chat-messages" role="log" aria-label="Conversation" aria-live="polite" tabindex="0">
+        <section class="bw-chat-welcome" aria-labelledby="bw-chat-welcome-title">
+            <h3 id="bw-chat-welcome-title">Hi, how can we help?</h3>
+            <p>Ask how something works in Bridgeway. Help explains the steps; it can't see your records or make changes.</p>
+            <div class="bw-chat-starters" role="group" aria-label="Suggested questions">
+                    <button type="button" data-ask="What is Bridgeway?">
+                        <span>What is Bridgeway?</span>
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                    </button>
+                    <button type="button" data-ask="How do I get an account?">
+                        <span>How do I get an account?</span>
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                    </button>
+                    <button type="button" data-ask="Where can I browse internships?">
+                        <span>Where can I browse internships?</span>
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                    </button>
+            </div>
+        </section>
+    </div>
+    <p class="bw-chat-sr" role="status"></p>
+    <form class="bw-chat-form" novalidate data-ux-skip>
+        <textarea name="question" rows="1" data-portal-count="own" aria-label="Your question" placeholder="Ask a question…" maxlength="1500" dir="auto" autocomplete="off" required></textarea>
+        <button type="submit" aria-label="Send" disabled>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+        </button>
+    </form>
+    <div class="bw-chat-foot">
+        <small class="bw-chat-note">Answers can be wrong. Keep personal details out of chat.</small>
+        <small class="bw-chat-count" aria-hidden="true" hidden></small>
+    </div>
+</dialog>
+
+    
+  <script src="page-assets/home/home.js"></script>
+
+</body>
+</html>
